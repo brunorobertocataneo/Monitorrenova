@@ -12,7 +12,7 @@
 ![n8n](https://img.shields.io/badge/n8n-Demo-EA4B71?logo=n8n&logoColor=white)
 ![Status](https://img.shields.io/badge/Projeto-Acad%C3%AAmico-228B22)
 
-**[Funcionalidades](#-funcionalidades) · [Tecnologias](#-tecnologias) · [Instalação](#-como-executar) · [Documentação](#-documentação-técnica)**
+**[Telas](#telas-do-sistema) · [Funcionalidades](#-funcionalidades) · [Tecnologias](#-tecnologias) · [Instalação](#-como-executar) · [Documentação](#-documentação-técnica)**
 
 </div>
 
@@ -54,6 +54,18 @@ A navegação principal mantém Início, Vendedores e Consultar seguros. A seç�
 - **Novembro/2026:** 50 seguros fictícios.
 - **Dezembro/2026:** 62 seguros fictícios.
 - **Total:** 127 seguros, distribuídos entre cinco vendedores fictícios.
+
+## Telas do sistema
+
+Capturas da aplicação em execução local, com dados fictícios. Clique nas imagens para ampliar.
+
+| Vencimentos do dia | Armário de vendedores |
+| --- | --- |
+| [![Painel com vencimentos agrupados por vendedor](docs/screenshots/01-painel.jpg)](docs/screenshots/01-painel.jpg) | [![Armário virtual com cinco pastas de vendedores](docs/screenshots/02-armario-vendedores.jpg)](docs/screenshots/02-armario-vendedores.jpg) |
+
+| Consulta de seguros | Tarefas de acompanhamento |
+| --- | --- |
+| [![Filtros de vencimento e resultados de apólices fictícias](docs/screenshots/03-consulta-seguros.jpg)](docs/screenshots/03-consulta-seguros.jpg) | [![Indicadores e formulário de tarefas com um exemplo pendente](docs/screenshots/04-tarefas.jpg)](docs/screenshots/04-tarefas.jpg) |
 
 ## 🧰 Tecnologias
 
